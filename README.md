@@ -1,1 +1,0 @@
-# theameMaker-for-Vencord
